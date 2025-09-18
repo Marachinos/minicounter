@@ -19,8 +19,8 @@
 
                 if (val == "5")
                 {
-                    //kommentar
-                Console.WriteLine("Avslutar programmet...");
+                    //Avsluta programmet
+                    Console.WriteLine("Avslutar programmet...");
                     break;
                 }
                 Console.WriteLine("Ange första talet: ");
