@@ -39,6 +39,8 @@
                 int resultat = 0;
                 bool ok = true;
 
+                //Räknar ut resultatet av talen beroende på valt räknesätt
+
                 switch (val)
                 {
                     case "1":
