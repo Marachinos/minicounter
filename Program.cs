@@ -6,7 +6,7 @@
         {
             while (true)
             {
-                
+                //MiniCalculator, Gör ett val av räknesätt
                 Console.WriteLine("Min Minikalkylator");
                 Console.WriteLine("1. Addition (+)");
                 Console.WriteLine("2. Subtraktion (-)");
